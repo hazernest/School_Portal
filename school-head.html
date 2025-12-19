@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>School Head Portal</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-row">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="assets/phillipine_transparency_seal_logo.png" alt="Philippine transparency seal" />
+                <span>School Portal</span>
+            </a>
+            <nav class="main-nav" aria-label="Primary">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="#overview">Overview</a>
+                <a href="#teacher-activities">Teacher Activities</a>
+                <a href="calendar.html">Calendar</a>
+                <a href="#approvals">Approvals</a>
+            </nav>
+            <div class="cta-row">
+                <div class="pill" id="auth-pill" aria-live="polite"></div>
+                <button class="btn" id="signout-btn" type="button">Sign out</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-head">
+            <h1>School Head Portal</h1>
+            <p class="muted">High-level dashboards and approvals (placeholder).</p>
+        </section>
+
+        <section id="overview" class="dashboard">
+            <div class="card">
+                <div class="kpi">
+                    <div>
+                        <div class="muted compact">School-wide Attendance</div>
+                        <div class="kpi-value" id="head-attendance">91%</div>
+                    </div>
+                    <span class="pill">Month</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="kpi">
+                    <div>
+                        <div class="muted compact">Avg. Performance</div>
+                        <div class="kpi-value" id="head-performance">87</div>
+                    </div>
+                    <span class="pill">Quarter</span>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Highlights</h3>
+                <ul class="list">
+                    <li><span class="pill">Trend</span> Improved attendance in Grade 10</li>
+                    <li><span class="pill">Alert</span> Missing submissions in Section B</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="grid two section">
+            <div class="card">
+                <h2>Monthly Attendance by Section</h2>
+                <div class="chart" id="head-attendance-by-section" aria-live="polite"></div>
+            </div>
+            <div class="card">
+                <h2>Monthly Performance by Section</h2>
+                <div class="chart" id="head-performance-by-section" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="card">
+                <h2>Upcoming Events</h2>
+                <ul class="list" id="head-upcoming-events"></ul>
+                <div class="cta-row mt-sm">
+                    <a class="btn" href="calendar.html">Open Calendar</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="teacher-activities" class="grid two section">
+            <div class="card">
+                <h2>Teacher Activities</h2>
+                <ul class="list">
+                    <li><span class="pill">Review</span> Audit grading completion</li>
+                    <li><span class="pill">Plan</span> Approve innovation research topics</li>
+                </ul>
+            </div>
+            <div class="card" id="approvals">
+                <h2>Approvals</h2>
+                <p class="muted">Placeholder approvals queue.</p>
+                <div class="grid two">
+                    <div class="card compact">
+                        <div class="muted compact">Pending</div>
+                        <div class="kpi-value" id="head-pending">3</div>
+                    </div>
+                    <div class="card compact">
+                        <div class="muted compact">Approved</div>
+                        <div class="kpi-value" id="head-approved">12</div>
+                    </div>
+                </div>
+                <div class="divider"></div>
+                <div id="approvals-list" aria-live="polite"></div>
+                <div class="cta-row mt-sm">
+                    <button class="btn primary" id="head-approve-selected" type="button">Approve Selected</button>
+                    <button class="btn ghost" id="head-request-changes" type="button">Request Changes</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="muted">School Head Portal</p>
+        </div>
+    </footer>
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>

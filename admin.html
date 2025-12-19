@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Admin Portal</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-row">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="assets/phillipine_transparency_seal_logo.png" alt="Philippine transparency seal" />
+                <span>School Portal</span>
+            </a>
+            <nav class="main-nav" aria-label="Primary">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="#tickets">Access Tickets</a>
+                <a href="calendar.html">Calendar</a>
+                <a href="#announcements">Announcements</a>
+            </nav>
+            <div class="cta-row">
+                <div class="pill" id="auth-pill" aria-live="polite"></div>
+                <button class="btn" id="signout-btn" type="button">Sign out</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-head">
+            <h1>Admin Portal</h1>
+            <p class="muted">Manage announcements, org chart content, and access requests.</p>
+        </section>
+
+        <section id="tickets" class="grid two">
+            <div class="card">
+                <h2>Access Tickets</h2>
+                <p class="muted">Fetched from serverless endpoint.</p>
+                <div class="cta-row">
+                    <button class="btn primary" id="refresh-tickets" type="button">Refresh</button>
+                    <button class="btn ghost" id="check-access" type="button">Check Access</button>
+                </div>
+                <div class="divider"></div>
+                <div id="tickets-list" aria-live="polite"></div>
+                <pre class="code" id="tickets-out" aria-live="polite"></pre>
+            </div>
+            <div class="card">
+                <h2>Quick Actions</h2>
+                <ul class="list">
+                    <li><span class="pill">Approve</span> Approve request (placeholder)</li>
+                    <li><span class="pill">Create</span> Create user account (placeholder)</li>
+                    <li><span class="pill">Update</span> Update portal content (placeholder)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="announcements" class="section">
+            <h2>Announcements</h2>
+            <div class="grid three">
+                <div class="card">
+                    <h3>School Holiday</h3>
+                    <p class="muted">Announcement content placeholder.</p>
+                </div>
+                <div class="card">
+                    <h3>Exam Week</h3>
+                    <p class="muted">Announcement content placeholder.</p>
+                </div>
+                <div class="card">
+                    <h3>Club Activities</h3>
+                    <p class="muted">Announcement content placeholder.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="reports" class="section">
+            <h2>Reports (Demo)</h2>
+            <div class="grid two">
+                <div class="card">
+                    <h3>Upcoming Events</h3>
+                    <ul class="list" id="admin-upcoming-events"></ul>
+                    <div class="cta-row mt-sm">
+                        <a class="btn" href="calendar.html">Open Calendar</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Monthly Attendance by Section</h3>
+                    <div class="chart" id="admin-attendance-by-section" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="muted">Admin Portal</p>
+        </div>
+    </footer>
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>

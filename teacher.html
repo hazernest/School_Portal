@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Teacher Portal</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-row">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="assets/phillipine_transparency_seal_logo.png" alt="Philippine transparency seal" />
+                <span>School Portal</span>
+            </a>
+            <nav class="main-nav" aria-label="Primary">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="#dashboard">Dashboard</a>
+                <a href="#management">Student Management</a>
+                <a href="calendar.html">Calendar</a>
+                <a href="#payroll">Payroll</a>
+            </nav>
+            <div class="cta-row">
+                <div class="pill" id="auth-pill" aria-live="polite"></div>
+                <button class="btn" id="signout-btn" type="button">Sign out</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-head">
+            <h1>Teacher Portal</h1>
+            <p class="muted">Assign activities, monitor progress, grade students, and manage report cards.</p>
+        </section>
+
+        <section id="dashboard" class="dashboard">
+            <div class="card">
+                <h3>Performance (placeholder)</h3>
+                <div class="chart">
+                    <div class="chart-bar" style="--p:72%"><span>Quiz</span><b>72%</b></div>
+                    <div class="chart-bar" style="--p:86%"><span>Activities</span><b>86%</b></div>
+                    <div class="chart-bar" style="--p:78%"><span>Assignments</span><b>78%</b></div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Attendance by Section</h3>
+                <div class="chart">
+                    <div class="chart-bar" style="--p:92%"><span>Section A</span><b>92%</b></div>
+                    <div class="chart-bar" style="--p:88%"><span>Section B</span><b>88%</b></div>
+                    <div class="chart-bar" style="--p:95%"><span>Section C</span><b>95%</b></div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Teacher Activities</h3>
+                <ul class="list">
+                    <li><span class="pill">Task</span> Upload lesson plan — Due Friday</li>
+                    <li><span class="pill">Memo</span> Submit quarterly grades — Due next week</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="grid two section">
+            <div class="card">
+                <h2>Upcoming Calendar Events</h2>
+                <p class="muted compact">Events relevant to your section(s) and role.</p>
+                <ul class="list" id="teacher-upcoming-events"></ul>
+                <div class="cta-row mt-sm">
+                    <a class="btn" href="calendar.html">Open Calendar</a>
+                </div>
+            </div>
+            <div class="card">
+                <h2>Gradebook Preview</h2>
+                <p class="muted compact">Category averages per student (demo data).</p>
+                <div id="teacher-gradebook" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section id="management" class="grid two section">
+            <div class="card">
+                <h2>Assign Activity</h2>
+                <label>Section
+                    <select id="teacher-section">
+                        <option>Grade 10 - A</option>
+                        <option>Grade 10 - B</option>
+                    </select>
+        </label>
+                <label>Activity name
+                    <input id="teacher-activity-title" placeholder="e.g., Algebra worksheet" />
+        </label>
+                <div class="cta-row">
+                    <button class="btn primary" id="teacher-assign" type="button">Assign</button>
+                    <button class="btn ghost" type="button">Add Comment</button>
+                </div>
+                <p class="muted compact">(Placeholder UI: wiring to DB can be added next.)</p>
+                <div class="divider"></div>
+                <h3>Assigned Activities</h3>
+                <div id="teacher-assignments" aria-live="polite"></div>
+            </div>
+            <div class="card">
+                <h2>Report Card</h2>
+                <p class="muted">Auto-calculation using attendance and scores (placeholder).</p>
+                <div class="grid two">
+                    <div class="card compact">
+                        <div class="muted compact">Attendance Weight</div>
+                        <div class="kpi-value">20%</div>
+                    </div>
+                    <div class="card compact">
+                        <div class="muted compact">Scores Weight</div>
+                        <div class="kpi-value">80%</div>
+                    </div>
+                </div>
+                <div class="divider"></div>
+                <h3>Quick Grade</h3>
+                <label>Activity
+                    <select id="teacher-grade-activity"></select>
+                </label>
+                <label>Student
+                    <select id="teacher-grade-student"></select>
+                </label>
+                <label>Score
+                    <input id="teacher-grade-score" type="number" min="0" max="100" placeholder="0-100" />
+                </label>
+                <div class="cta-row">
+                    <button class="btn primary" id="teacher-save-grade" type="button">Save Grade</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="payroll" class="section">
+            <h2>Payroll</h2>
+            <div class="grid two">
+                <div class="card">
+                    <div class="muted compact">Latest Payslip</div>
+                    <div class="kpi-value">Available</div>
+                </div>
+                <div class="card">
+                    <div class="muted compact">Next Payout</div>
+                    <div class="kpi-value">Jan 05</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="muted">Teacher Portal</p>
+        </div>
+    </footer>
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>

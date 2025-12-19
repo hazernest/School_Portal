@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>School Web Portal</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-row">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="assets/phillipine_transparency_seal_logo.png" alt="Philippine transparency seal" />
+                <span>School Portal</span>
+            </a>
+            <nav class="main-nav" aria-label="Primary">
+                <a href="index.html#features">Features</a>
+                <a href="index.html#portals">Portals</a>
+                <a href="index.html#request">Request Access</a>
+            </nav>
+            <div class="cta-row">
+                <div class="pill" id="auth-pill" aria-live="polite"></div>
+                <button class="btn primary" id="signin-btn" type="button">Sign in</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-card card">
+                    <h1 class="hero-title">Modern School Web Portal</h1>
+                    <p class="muted">Clean, card-based UI with role portals and serverless request handling.</p>
+                    <div class="cta-row">
+                        <a class="btn primary" href="#portals">Open a Portal</a>
+                        <a class="btn ghost" href="#request">Request Access</a>
+                    </div>
+                    <div class="muted compact">Tip: click Sign in to unlock portal links.</div>
+                </div>
+                <div class="hero-visual card">
+                    <div class="grid two">
+                        <div class="card compact">
+                            <div class="pill">Student</div>
+                            <h3>Grades & Attendance</h3>
+                            <p class="muted">Dashboard by subject, deadlines, and enrollment.</p>
+                        </div>
+                        <div class="card compact">
+                            <div class="pill">Teacher</div>
+                            <h3>Assign & Grade</h3>
+                            <p class="muted">Progress tracking and report card management.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container section">
+            <h2>School Overview</h2>
+            <div class="grid two">
+                <div class="card">
+                    <h3>School Information</h3>
+                    <ul class="list">
+                        <li><span class="pill">Address</span> (Add your campus address)</li>
+                        <li><span class="pill">Contact</span> (Add phone/email)</li>
+                        <li><span class="pill">Office</span> Mon–Fri, 7:30 AM–4:30 PM</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Mission & Vision</h3>
+                    <div class="grid two">
+                        <div class="card compact">
+                            <div class="pill">Mission</div>
+                            <p class="muted">Provide quality education, build character, and foster lifelong learning.</p>
+                        </div>
+                        <div class="card compact">
+                            <div class="pill">Vision</div>
+                            <p class="muted">A community of learners prepared for future success and responsible citizenship.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="container grid three features-grid">
+            <div class="card">
+                <h3>Calendar</h3>
+                <p class="muted">Subject schedules, deadlines, and school activities.</p>
+            </div>
+            <div class="card">
+                <h3>Dashboards</h3>
+                <p class="muted">Role-based dashboards with clear KPIs and charts (placeholder).</p>
+            </div>
+            <div class="card">
+                <h3>Requests</h3>
+                <p class="muted">Access requests flow through Netlify serverless endpoints.</p>
+            </div>
+        </section>
+
+        <section class="container section grid three">
+            <div class="card">
+                <h3>Announcements</h3>
+                <ul class="list">
+                    <li><span class="pill">New</span> Enrollment schedule posted.</li>
+                    <li><span class="pill">Update</span> PTA meeting next week.</li>
+                    <li><span class="pill">Notice</span> Uniform policy reminder.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Activities</h3>
+                <ul class="list">
+                    <li><span class="pill">Club</span> Science club orientation</li>
+                    <li><span class="pill">Sports</span> Intramurals registration</li>
+                    <li><span class="pill">Arts</span> Poster making contest</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>School Calendar</h3>
+                <ul class="list">
+                    <li><span class="pill">Dec</span> Quarterly exams</li>
+                    <li><span class="pill">Jan</span> Resume classes</li>
+                    <li><span class="pill">Feb</span> Foundation day</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="portals" class="container">
+            <h2>Portals</h2>
+            <div class="grid three">
+                <a class="card link-card" href="student.html" data-requires-auth>
+                    <h4>Student Portal</h4>
+                    <p class="muted">Dashboard, subjects, deadlines, enrollment certificate.</p>
+                    <span class="pill">student.html</span>
+                </a>
+                <a class="card link-card" href="teacher.html" data-requires-auth>
+                    <h4>Teacher Portal</h4>
+                    <p class="muted">Student management, grading, report cards, payroll.</p>
+                    <span class="pill">teacher.html</span>
+                </a>
+                <a class="card link-card" href="admin.html" data-requires-auth>
+                    <h4>Admin Portal</h4>
+                    <p class="muted">Announcements, org chart, accounts and access tickets.</p>
+                    <span class="pill">admin.html</span>
+                </a>
+            </div>
+            <div class="grid two section">
+                <a class="card link-card" href="school-head.html" data-requires-auth>
+                    <h4>School Head Portal</h4>
+                    <p class="muted">Teacher activities, approvals, overview reporting.</p>
+                    <span class="pill">school-head.html</span>
+                </a>
+                <div class="card">
+                    <h4>Organizational Chart</h4>
+                    <p class="muted">A simple org chart overview (placeholder).</p>
+                    <ul class="list">
+                        <li><span class="pill">School Head</span> Principal</li>
+                        <li><span class="pill">Admin</span> Registrar · Finance · Guidance</li>
+                        <li><span class="pill">Teachers</span> Department heads · Faculty</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="request" class="container section">
+            <h2>Request Access</h2>
+            <div class="grid two">
+                <form class="card" data-netlify="true" name="access-request" id="access-request" netlify-honeypot="bot-field">
+                    <input type="hidden" name="form-name" value="access-request" />
+                    <label>
+            Full name
+            <input name="name" required autocomplete="name" />
+          </label>
+                    <label>
+            Email
+            <input type="email" name="email" required autocomplete="email" />
+          </label>
+                    <label class="hidden">
+            bot-field
+            <input name="bot-field" />
+          </label>
+                    <label>
+            Role
+            <select name="role" required>
+              <option value="student">Student</option>
+              <option value="teacher">Teacher</option>
+              <option value="admin">Admin</option>
+              <option value="school-head">School Head</option>
+            </select>
+          </label>
+                    <div class="cta-row">
+                        <button class="btn primary" type="submit">Send Request</button>
+                        <button class="btn" type="reset">Reset</button>
+                    </div>
+                    <div id="form-status" aria-live="polite" class="muted compact"></div>
+                </form>
+                <div class="card">
+                    <h3>What happens next?</h3>
+                    <p class="muted">This demo posts your request to a serverless endpoint. In a real system, admins approve and provision accounts.</p>
+                    <div class="divider"></div>
+                    <button class="btn ghost" id="view-tickets" type="button">View Sample Tickets</button>
+                    <div class="divider"></div>
+                    <div id="tickets-list" aria-live="polite"></div>
+                    <pre class="code" id="tickets-out" aria-live="polite"></pre>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="muted">© School Portal demo</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,69 @@
+Highschool or Elementary school website / portal 
+
+main page:
+
+	School information
+
+	mission /vision 
+
+	announcement 
+	activities 
+	school callendar
+
+	organizational chart
+
+Portals:
+	
+	Student Portal
+	Teacher Portal
+	Admin Portal
+	School Head Portal
+
+Student portal:
+
+	Callendar
+		Subject Schedules
+		Deadlines
+		School Activities
+
+	Dashboard
+		Grades per subject
+		Attendance
+			Scores:
+				Quiz
+				Activities
+				Assignment 
+				Performance Task
+	Subjects:
+		Activities per subject
+		Asignment per subject
+		Performance Task per subject
+
+	Enrollment
+		Certificate of enrollment
+		Track untill grade 12 
+
+Teacher Portal 
+
+	Callendar
+		Subject Schedules
+		Deadlines
+		School Activities
+
+	DashBoard
+		Student performance per activity using pie graph 
+		Attendance graph per section 
+		Overall Student performance
+	Student Management
+		Assign Activities per student/section/grade level 
+		Monitor Task Progress give comments per student/section/grade level
+		Give grade for Quiz Activities Assignment Performance Task per Student 
+		Report Card Management (Auto Calculate using attendance and scores) can be edit my teacher will be logged
+
+	 Teacher Activities
+		Activities Assigned by School Head 
+
+	PayRoll 
+		
+	Inovation Reasearches 
+

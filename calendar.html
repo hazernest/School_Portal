@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>School Calendar</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-row">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="assets/phillipine_transparency_seal_logo.png" alt="Philippine transparency seal" />
+                <span>School Portal</span>
+            </a>
+            <nav class="main-nav" aria-label="Primary">
+                <a href="index.html">Home</a>
+                <a href="student.html" data-requires-auth>Student</a>
+                <a href="teacher.html" data-requires-auth>Teacher</a>
+                <a href="admin.html" data-requires-auth>Admin</a>
+                <a href="school-head.html" data-requires-auth>School Head</a>
+            </nav>
+            <div class="cta-row">
+                <div class="pill" id="auth-pill" aria-live="polite"></div>
+                <button class="btn" id="signout-btn" type="button">Sign out</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-head">
+            <h1>School Calendar</h1>
+            <p class="muted">Monthly view with events and deadlines. Click a date to see details.</p>
+        </section>
+
+        <section class="grid two">
+            <div class="card">
+                <div class="calendar-toolbar">
+                    <button class="btn" id="cal-prev" type="button">Prev</button>
+                    <div>
+                        <div class="muted compact">Month</div>
+                        <div class="kpi-value" id="cal-month">—</div>
+                    </div>
+                    <button class="btn" id="cal-next" type="button">Next</button>
+                </div>
+                <div class="calendar-weekdays" aria-hidden="true">
+                    <div>Sun</div>
+                    <div>Mon</div>
+                    <div>Tue</div>
+                    <div>Wed</div>
+                    <div>Thu</div>
+                    <div>Fri</div>
+                    <div>Sat</div>
+                </div>
+                <div class="calendar-grid" id="calendar-grid" role="grid" aria-label="Calendar"></div>
+                <div class="muted compact mt-sm">Showing events for your current role (if signed in).</div>
+            </div>
+
+            <div class="card">
+                <h2 id="cal-selected-title">Selected Day</h2>
+                <div class="muted compact" id="cal-selected-subtitle"></div>
+                <div class="divider"></div>
+                <div id="cal-day-events" aria-live="polite"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="muted">Calendar</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>

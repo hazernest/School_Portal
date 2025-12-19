@@ -1,0 +1,17 @@
+# Netlify
+.netlify/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs
+*.log
+
+# Node (if added later)
+node_modules/
+
+# Env files (if added later)
+.env
+.env.*

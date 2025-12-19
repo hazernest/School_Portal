@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-row">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="assets/phillipine_transparency_seal_logo.png" alt="Philippine transparency seal" />
+                <span>School Portal</span>
+            </a>
+            <nav class="main-nav" aria-label="Primary">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="#dashboard">Dashboard</a>
+                <a href="calendar.html">Calendar</a>
+                <a href="#subjects">Subjects</a>
+            </nav>
+            <div class="cta-row">
+                <div class="pill" id="auth-pill" aria-live="polite"></div>
+                <button class="btn" id="signout-btn" type="button">Sign out</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-head">
+            <h1>Student Portal</h1>
+            <p class="muted">Your classes, deadlines, grades, and attendance at a glance.</p>
+        </section>
+
+        <section id="dashboard" class="dashboard">
+            <div class="card">
+                <div class="kpi">
+                    <div>
+                        <div class="muted compact">Attendance</div>
+                        <div class="kpi-value" id="student-attendance">96%</div>
+                    </div>
+                    <span class="pill">This week</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="kpi">
+                    <div>
+                        <div class="muted compact">Overall Grade</div>
+                        <div class="kpi-value" id="student-overall-grade">89</div>
+                    </div>
+                    <span class="pill">Average</span>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Scores Breakdown</h3>
+                <div class="grid two">
+                    <div class="card compact">
+                        <div class="muted compact">Quiz</div>
+                        <div class="kpi-value" id="student-score-quiz">92</div>
+                    </div>
+                    <div class="card compact">
+                        <div class="muted compact">Activities</div>
+                        <div class="kpi-value" id="student-score-activity">88</div>
+                    </div>
+                    <div class="card compact">
+                        <div class="muted compact">Assignments</div>
+                        <div class="kpi-value" id="student-score-assignment">90</div>
+                    </div>
+                    <div class="card compact">
+                        <div class="muted compact">Performance Task</div>
+                        <div class="kpi-value" id="student-score-performance">85</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="attendance" class="section">
+            <h2>Attendance Summary (This Month)</h2>
+            <div class="grid two">
+                <div class="card">
+                    <div class="kpi">
+                        <div>
+                            <div class="muted compact">Present / School Days</div>
+                            <div class="kpi-value" id="student-attendance-month">—</div>
+                        </div>
+                        <span class="pill" id="student-attendance-month-pct">—</span>
+                    </div>
+                    <p class="muted compact mt-sm" id="student-attendance-month-note"></p>
+                </div>
+                <div class="card">
+                    <h3>Daily Record</h3>
+                    <div id="student-attendance-table" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="grades" class="section">
+            <h2>Grade Computation</h2>
+            <p class="muted">Breakdown of graded items (e.g., Quiz 1–4, Activities 1–4). This is demo data for visual purposes.</p>
+            <div id="student-grade-details" aria-live="polite"></div>
+        </section>
+
+        <section id="calendar" class="grid two section">
+            <div class="card">
+                <h2>Calendar</h2>
+                <div class="calendar-toolbar">
+                    <a class="btn" href="calendar.html">Open Calendar</a>
+                    <div class="pill" id="student-calendar-month">—</div>
+                </div>
+                <div class="calendar-weekdays" aria-hidden="true">
+                    <div>Sun</div>
+                    <div>Mon</div>
+                    <div>Tue</div>
+                    <div>Wed</div>
+                    <div>Thu</div>
+                    <div>Fri</div>
+                    <div>Sat</div>
+                </div>
+                <div class="calendar-grid calendar-mini" id="student-calendar-mini" role="grid" aria-label="Mini calendar"></div>
+                <div class="divider"></div>
+                <h3>Upcoming</h3>
+                <ul class="list" id="student-upcoming"></ul>
+            </div>
+            <div class="card">
+                <h2>Enrollment</h2>
+                <p class="muted">Download certificate of enrollment and view track until Grade 12 (placeholder).</p>
+                <div class="cta-row">
+                    <button class="btn primary" type="button">Certificate of Enrollment</button>
+                    <button class="btn ghost" type="button">Track to Grade 12</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="subjects" class="section">
+            <h2>Subjects</h2>
+            <div class="grid three" id="student-subjects">
+                <div class="card">
+                    <h3>Math</h3>
+                    <p class="muted">Activities, assignments, performance tasks.</p>
+                </div>
+                <div class="card">
+                    <h3>Science</h3>
+                    <p class="muted">Activities, assignments, performance tasks.</p>
+                </div>
+                <div class="card">
+                    <h3>English</h3>
+                    <p class="muted">Activities, assignments, performance tasks.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="muted">Student Portal</p>
+        </div>
+    </footer>
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>
